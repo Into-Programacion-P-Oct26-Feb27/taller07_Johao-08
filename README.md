@@ -1,4 +1,6 @@
 # Taller07
+
+Integrantes: Dereck Vásquez, Hector Fernandez
 ## Parte 1
 
 ### Taller 7 (Laboratorio): Construcción de programas usando estructuras de control repetitivas (while)
@@ -110,3 +112,5 @@ Analice la lógica
 | 6 | 1 | 11 | − | −1/11 |
 | 7 | 1 | 13 | + | 1/13 |
 | 8 | 1 | 15 | − | −1/15 |
+
+
